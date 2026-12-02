@@ -1,0 +1,6 @@
+{
+  "name": "DEBX",
+  "description": "Independent Linux environment platform for Android with base environment, pkg manager, proot-distro architecture, terminal emulator, display manager, and XENUS security.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
